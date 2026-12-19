@@ -1,2 +1,3 @@
-# Noema v0.6 preview
-Formerly Dayframe. Deploy all files at the existing GitHub Pages path. Existing localStorage key retained. Export backup before updating. New capture, search, board, calendar, weekly focus and daily reflection. IndexedDB and full linked knowledge model deferred. No external dependencies.
+# NOEMA V0.6 — Nordic
+
+Offline-first personal planner. Deploy all six files to the existing GitHub Pages root. Keep the existing URL and export a JSON backup before updating. Close all open app windows and reopen online to activate the new service worker. LocalStorage key remains dayframe-v1. No external fonts or network dependencies. IndexedDB migration is deferred.
